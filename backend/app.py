@@ -19,6 +19,9 @@ MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
 
 client = genai.Client(api_key=API_KEY) if API_KEY else None
 
+print("GEMINI_API_KEY present:", bool(API_KEY))
+print("GEMINI_MODEL:", MODEL)
+
 
 def generate_ai_response(prompt):
     """Generate a response using the Gemini API."""
