@@ -1,7 +1,7 @@
 
 "use strict";
 
-const API_BASE = "http://127.0.0.1:5000";
+const API_BASE = "https://studymate-ai-backend-3fnb.onrender.com";
 const TASKS_KEY = "studyMateTasksV2";
 const REMINDERS_KEY = "studyMateRemindersV1";
 
