@@ -21,7 +21,7 @@ client = genai.Client(api_key=API_KEY) if API_KEY else None
 
 print("GEMINI_API_KEY present:", bool(API_KEY))
 print("GEMINI_MODEL:", MODEL)
-
+print("GEMINI variable names:", [name for name in os.environ if "GEMINI" in name.upper()])
 
 def generate_ai_response(prompt):
     """Generate a response using the Gemini API."""
